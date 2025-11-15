@@ -1,0 +1,9 @@
+return nasi goreng
+
+bahan-bahan:
+- nasi
+- telur
+
+Langkah-Langkah:
+1. Goreng nasi
+2. Selesai
