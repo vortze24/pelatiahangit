@@ -1,9 +1,12 @@
-return nasi goreng
+resep nasi goreng
 
 bahan-bahan:
 - nasi
 - telur
 
 Langkah-Langkah:
-1. Goreng nasi
-2. Selesai
+1. Masukkan minyak
+2. Panaskan minyak sampai panas
+3. Masukkan nasi ke dalam wajan
+4. Masukkan telur
+5. 
